@@ -1,6 +1,13 @@
 (function () {
   "use strict";
   var EN = {
+    "Télémétrie": "Telemetry",
+    "Nouveau : Dashboard télémétrie": "New: telemetry dashboard",
+    "Ton deuxième écran devient un tableau de bord pour Farming Simulator 25 : vitesse, carburant, carte, champs, stocks et météo.": "Your second screen becomes a Farming Simulator 25 dashboard: speed, fuel, map, fields, stocks and weather.",
+    "Voir et télécharger": "View and download",
+    "Nouveau : menu pour GTA V": "New: GTA V menu",
+    "Kirikouano Menu pour GTA V (mode histoire, hors ligne). Pas de téléchargement direct : la licence est liée à votre PC. Demandez l'accès par mail.": "Kirikouano Menu for GTA V (story mode, offline). No direct download: the licence is tied to your PC. Request access by email.",
+    "Voir la page GTA V": "See the GTA V page",
     "Glisse ton fichier .zip ici": "Drop your .zip file here",
     "ou clique pour le choisir. Le calcul se fait dans ton navigateur : le fichier n'est jamais envoyé.": "or click to choose it. The calculation runs in your browser: the file is never uploaded.",
     "Ou, avec PowerShell, ouvre-le dans ton dossier de téléchargements :": "Or, with PowerShell, open it in your downloads folder:",

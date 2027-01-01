@@ -29,6 +29,27 @@ ul{margin:0;padding-left:20px}li{margin:4px 0}
 code{background:rgba(180,92,255,.15);padding:1px 6px;border-radius:6px}
 footer{margin-top:28px;font-size:.85rem;color:var(--mut)}
 @media(max-width:620px){.hero{grid-template-columns:1fr}.hero img{max-width:180px}}
+
+/* habillage commun */
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap");
+body{background:linear-gradient(rgba(10,8,6,.35),rgba(10,8,6,.6)),url("fond.jpg") center bottom/cover fixed no-repeat #120c06}
+h1,h2{font-family:"Bebas Neue","Barlow Condensed","Arial Narrow",Impact,sans-serif;font-weight:400;letter-spacing:.04em;text-shadow:0 3px 14px #000}
+.btn{border:0;border-radius:999px;background:linear-gradient(180deg,#ffd978,#ffab2e 55%,#f08a12);color:#241502;padding:14px 32px;box-shadow:inset 0 1px 0 #fff8,0 5px 0 #9a5208,0 14px 28px -8px #000;transition:transform .15s,filter .15s}
+.btn:hover,.btn:focus-visible{transform:translateY(-2px);filter:brightness(1.08);box-shadow:0 7px 0 #9a5208,0 20px 34px -8px rgba(255,160,30,.65)}
+.card,ol:not(.steps) li,details{background:linear-gradient(160deg,rgba(62,40,14,.9),rgba(16,14,10,.9));border:1px solid rgba(255,190,80,.45);border-radius:18px;box-shadow:inset 0 1px 0 rgba(255,225,160,.22),0 16px 30px -16px #000}
+footer{padding-bottom:80px}
+:root{--bg:#120c06;--card:#1d1710;--line:#6b4a1c;--txt:#fff6e6;--mut:#e4dac6;--neon:#ffb43a;--neon2:#ffcf73}
+.hero img{box-shadow:0 0 32px rgba(255,170,40,.55);background:rgba(24,17,9,.9)}
+.hero{background:rgba(14,11,8,.72);border-radius:22px;padding:18px}
+h1{text-shadow:0 3px 0 #b5610c,0 8px 24px #000;font-size:clamp(2.4rem,7vw,3.8rem)}
+h2{font-size:1.8rem}
+.tag{color:#ffcf73}
+.steps li:before{background:#ffb43a;color:#241502}
+.btn{color:#241502}
+.btn.alt{background:rgba(24,17,9,.85);color:#ffe9bd;border:2px solid #ffb43a;box-shadow:0 5px 0 rgba(0,0,0,.55)}
+code{background:rgba(255,180,60,.18)}
+footer{color:#f1e6d0;text-shadow:0 1px 3px #000}
+.w>p:first-child a{display:inline-block;background:rgba(24,17,9,.85);border:2px solid #ffb43a;border-radius:999px;padding:6px 18px;text-decoration:none}
 </style>
 </head>
 <body>
@@ -78,5 +99,6 @@ footer{margin-top:28px;font-size:.85rem;color:var(--mut)}
 
   <footer>© Kirikouano · Contact : kirikouano.mod@gmail.com</footer>
 </div>
+<script src="music.js"></script>
 </body>
 </html>
