@@ -645,6 +645,30 @@ h2::after{content:"";display:block;width:74px;height:4px;margin-top:6px;border-r
 .btn:active,.top-dl:active{transform:translateY(3px)!important;box-shadow:0 2px 0 #9a5208!important}
 .btn{font-size:1.75rem}
 .btn.inline{display:inline-flex}
+/* lecteur, boutons de parties, cadres */
+.demo-sec .frame{padding:12px;border:0;border-radius:24px;background:linear-gradient(145deg,#ffe29a,#c9781a 28%,#4a2a0c 55%,#e99a2c 82%,#ffd978);box-shadow:0 30px 60px -20px #000,0 0 40px -8px rgba(255,165,40,.55)}
+.demo-sec .frame::before,.demo-sec .frame::after{display:none}
+.demo-sec .frame .bar{background:rgba(18,12,6,.9);border-radius:14px 14px 0 0;padding:9px 14px;color:#ffd58a}
+.demo-sec .frame video{display:block;width:100%;background:#000;border-radius:0 0 14px 14px}
+.demo-sec .parts{gap:14px;margin-top:18px;justify-content:center;flex-wrap:wrap}
+.demo-sec .part{display:inline-flex;align-items:center;gap:12px;padding:9px 30px 9px 10px;font-family:var(--titre);font-size:1.6rem;letter-spacing:.08em;color:#ffe9bd;background:rgba(24,17,9,.85);border:2px solid rgba(255,184,70,.6);border-radius:999px;box-shadow:0 5px 0 rgba(0,0,0,.55);cursor:pointer;transition:transform .15s,filter .15s}
+.demo-sec .part::before{content:"▶";display:grid;place-items:center;width:38px;height:38px;border-radius:50%;font:1rem/1 sans-serif;background:var(--or);color:#241502}
+.demo-sec .part:hover{color:#fff;transform:translateY(-2px);filter:brightness(1.15)}
+.demo-sec .part.on{background:var(--or);color:#241502;border-color:#ffe29a;box-shadow:0 5px 0 #9a5208,0 14px 28px -8px rgba(255,160,30,.7)}
+.demo-sec .part.on::before{background:#241502;color:#ffc24d}
+.media-grid .gal3{gap:16px}
+.media-grid .gal3 figure,.feat div{background:linear-gradient(160deg,rgba(62,40,14,.82),rgba(16,14,10,.82));border:1px solid rgba(255,190,80,.45);border-radius:18px;box-shadow:inset 0 1px 0 rgba(255,225,160,.22),0 16px 30px -16px #000;transition:transform .18s,border-color .18s,box-shadow .18s}
+.media-grid .gal3 figure{padding:10px}
+.media-grid .gal3 figure:hover,.feat div:hover{transform:translateY(-4px);border-color:#ffc24d;box-shadow:0 18px 36px -14px rgba(255,160,30,.55)}
+.media-grid .gal3 a{border:2px solid #ffb43a;border-radius:12px}
+.media-grid .gal3 figcaption b{color:#ffcf73;font-family:var(--titre);font-size:1.55rem;font-weight:400}
+.media-grid .gal3 figcaption{color:#e9dfcc}
+.feat{gap:18px}
+.feat div{padding:20px}
+.feat h3{color:#ffcf73;font-size:1.7rem}
+.feat p{color:#e9dfcc}
+.shot-main,.gal img{border-radius:12px}
+.card{border-radius:18px;border-color:rgba(255,190,80,.4)}
 </style>
 </head>
 <body>
