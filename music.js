@@ -6,7 +6,7 @@
   var b = document.createElement("button");
   b.type = "button";
   b.style.cssText = "position:fixed;left:16px;bottom:16px;z-index:50;display:flex;align-items:center;gap:8px;padding:11px 20px;border:0;border-radius:999px;cursor:pointer;font:700 15px/1 system-ui,sans-serif;color:#241502;background:linear-gradient(180deg,#ffd978,#ffab2e 55%,#f08a12);box-shadow:0 4px 0 #9a5208,0 12px 24px -8px #000";
-  function paint() { b.textContent = a.paused ? "♪ Musique" : "❚❚ Pause"; b.setAttribute("aria-pressed", String(!a.paused)); }
+  function paint() { var m = innerWidth < 600; b.style.padding = m ? "11px 14px" : "11px 20px"; b.textContent = a.paused ? (m ? "♪" : "♪ Musique") : (m ? "❚❚" : "❚❚ Pause"); b.setAttribute("aria-label", a.paused ? "Lancer la musique" : "Couper la musique"); b.setAttribute("aria-pressed", String(!a.paused)); }
   var ev = ["pointerdown", "keydown"], waiting = false;
   function unwait() { if (!waiting) return; waiting = false; ev.forEach(function (n) { document.removeEventListener(n, first, true); }); }
   function first(e) { if (e.target === b) return; unwait(); play(); }
