@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; media-src 'self' blob: data:; connect-src 'self' https://api.github.com https://abacus.jasoncameron.dev; manifest-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' https://giscus.app; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://giscus.app; frame-src https://giscus.app; font-src https://fonts.gstatic.com; img-src 'self' data: https:; media-src 'self' blob: data:; connect-src 'self' https://api.github.com https://abacus.jasoncameron.dev; manifest-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Kirikouano Menu HUD : le menu HUD en 12 onglets pour Farming Simulator 25, avec catalogue de mods de la communauté.">
@@ -929,6 +929,13 @@ img.logo{width:40px;height:40px;border-radius:10px}
     <section class="block" id="versions" aria-labelledby="ver-title" hidden>
       <h2 id="ver-title">Historique des versions</h2>
       <div id="versions-list"></div>
+    </section>
+
+    <section class="block" id="commentaires" aria-labelledby="com-title">
+      <h2 id="com-title">Commentaires</h2>
+      <p>Donne ton avis. Un compte GitHub gratuit est demandé. Les messages sont publics.</p>
+      <script src="https://giscus.app/client.js" data-repo="KIRIKOUANO/kirikouano-menu-hud" data-repo-id="R_kgDOVWo2ow" data-category="Announcements" data-category-id="DIC_kwDOVWo2o84DO8jb" data-mapping="specific" data-term="Commentaires du site" data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="transparent_dark" data-lang="fr" data-loading="lazy" crossorigin="anonymous" async></script>
+      <div class="giscus"></div>
     </section>
 
     <section class="block" id="licence" aria-labelledby="lic-title">

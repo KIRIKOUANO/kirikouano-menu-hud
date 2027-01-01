@@ -1,6 +1,8 @@
 (function () {
   "use strict";
   var EN = {
+    "Commentaires": "Comments",
+    "Donne ton avis. Un compte GitHub gratuit est demandé. Les messages sont publics.": "Share your opinion. A free GitHub account is required. Messages are public.",
     "Télémétrie": "Telemetry",
     "Nouveau : Dashboard télémétrie": "New: telemetry dashboard",
     "Ton deuxième écran devient un tableau de bord pour Farming Simulator 25 : vitesse, carburant, carte, champs, stocks et météo.": "Your second screen becomes a Farming Simulator 25 dashboard: speed, fuel, map, fields, stocks and weather.",
