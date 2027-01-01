@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Kirikouano Menu HUD : le menu HUD en 12 onglets pour Farming Simulator 25, avec catalogue de mods de la communauté.">
 <meta name="color-scheme" content="dark light">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="logo-petit.png" type="image/png">
 <title>Kirikouano</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -669,6 +669,8 @@ h2::after{content:"";display:block;width:74px;height:4px;margin-top:6px;border-r
 .feat p{color:#e9dfcc}
 .shot-main,.gal img{border-radius:12px}
 .card{border-radius:18px;border-color:rgba(255,190,80,.4)}
+img.logo{width:40px;height:40px;border-radius:10px}
+.grand-logo{display:block;width:clamp(130px,16vw,190px);height:auto;margin-bottom:14px;filter:drop-shadow(0 12px 24px rgba(0,0,0,.7))}
 </style>
 </head>
 <body>
@@ -676,15 +678,7 @@ h2::after{content:"";display:block;width:74px;height:4px;margin-top:6px;border-r
 <div class="wrap" id="top">
   <header class="top">
     <a class="brand" href="#top" aria-label="Kirikouano, haut de page">
-      <svg class="logo" viewBox="0 0 64 64" aria-hidden="true">
-        <defs><clipPath id="kc"><rect x="16" y="14" width="34" height="36"/></clipPath></defs>
-        <polygon class="bg" points="4,4 46,4 60,18 60,60 18,60 4,46"/>
-        <g class="k" clip-path="url(#kc)" fill="none" stroke-width="8">
-          <path d="M20.5 14V50"/>
-          <path d="M24 32L48 9"/>
-          <path d="M24 32L48 55"/>
-        </g>
-      </svg>
+      <img class="logo" src="logo-petit.png" alt="">
       <span>Kirikouano</span>
     </a>
     <nav aria-label="Sections">
@@ -706,6 +700,7 @@ h2::after{content:"";display:block;width:74px;height:4px;margin-top:6px;border-r
     <section class="hero">
       <div class="hero-inner">
         <div>
+          <img class="grand-logo" src="logo.png" alt="Logo Kirikouano" width="190" height="190">
           <p class="eyebrow">Farming Simulator 25 / Mod HUD</p>
           <h1>Kirikouano</h1>
           <p class="lede">Le menu HUD en 12 onglets pour <strong>Farming Simulator 25</strong>. Un seul fichier à glisser dans ton dossier mods.</p>
